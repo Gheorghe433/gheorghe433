@@ -1,20 +1,22 @@
+# Rosca Gheorghe
+
 ## Date personale
-Rosca Gheorgheb   
+   
 Data Nasterii:02.06.2008    
 
 ## Contactte
-1.068476493  
-2.ghe ***@gmail.com  
+
+1. 068476493  
+2. ghe ***@gmail.com  
 
 ## Hobby
- basketball  
-fotbal  
+
+1. basketball  
+2. fotbal  
+
 ## Limbi:
-Romana  
-Rusa  
-Engleza   
-Franceza   
 
-
-
-
+1. Romana  
+2. Rusa  
+3. Engleza   
+4. Franceza 
